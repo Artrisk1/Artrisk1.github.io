@@ -1,1 +1,105 @@
+HTML:HTML (HyperText Markup Language) defines the structure and content of webpages
+We use HTML elements to create all of the paragraphs, headings, lists, images, and links that make up a typical webpage.
+
+ELEMENTS:Almost all elements on an HTML page are just pieces of content wrapped in opening and closing HTML tags.
+
+TAGS:HTML tags are essential building blocks that define the structure and content of a webpage.
+
+VOID ELEMENTS:Some HTML elements do not have a closing tag. These elements just have a single tag, like: <br> or <img>. 
+They are known as void elements because they are void of any content, there is nothing inside of them. No closing tag means they can’t wrap content like other tags do.
+
+BOILERPLATE:All HTML documents have the same basic structure or boilerplate that needs to be in place before anything useful can be done
+
+DOCTYPE:Every HTML page starts with a doctype declaration. The doctype’s purpose is to tell the browser what version of HTML it should use to render the document. 
+The latest version of HTML is HTML5, and the doctype for that version is <!DOCTYPE html>.
+
+HTML ELELMENT:After we declare the doctype, we need to provide an <html> element. This is what’s known as the root element of the document
+meaning that every other element in the document will be a descendant of it.<html lang="en">
+</html>
+the word lang here? It represents an HTML attribute which is associated with the given HTML tag i.e. <html> in this case.lang attribute tells the 
+anguage of the text in that element
+
+HEAD ELEMENT:The <head> element is where we put important meta-information about our webpages, and stuff required for our webpages to render correctly in the browser.
+ Inside the <head>, we should not use any element that displays content on the webpage.
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"> <!-- We should always have the <meta> tag with the charset encoding of the webpage in the <head> element: <meta charset="UTF-8">.
+Setting the encoding is very important because it ensures that the webpage will display special symbols and characters from different languages correctly in the browser-->.
+    <title>My First Webpage</title>
+  </head>
+</html>
+
+TITLE ELEMENT:Another element we should always include in the head of an HTML document is the <title> element.he <title> element is used to give webpages a human-readable
+ title, which is displayed in our webpage’s browser tab. For example, if you look at the current tab’s name of your browser, it will read “HTML Boilerplate  | The Odin Project”; this is the <title> of the current .html file.
+
+BODY ELEMENT:he final element needed to complete the HTML boilerplate is the <body> element. This is where all the content that will be displayed to users will go -
+ the text, images, lists, links, and so on.
+
+WORKING WITH TEXT:
+<p> tag will give space in the website also just like text written in html unlike <body which will compress the text without gap.
+
+HEADINGS:
+Headings are different from other HTML text elements: they are displayed larger and bolder than other text to signify that they are headings.
+There are 6 different levels of headings starting from <h1> to <h6>. The number within a heading tag represents that heading’s level. The largest and most important heading
+ is h1, while h6 is the tiniest heading at the lowest level.
+
+STRONG ELELMENT:
+he <strong> element makes text bold. It also semantically marks text as important; this affects tools, like screen readers, that users with visual impairments will 
+rely on to use your website. The tone of voice on some screen readers will change to communicate the importance of the text within a strong element. 
+To define a strong element, we wrap text content in a <strong> tag.
+
+<html>
+  <head>
+  </head>
+  <body>
+    <p>Lorem ipsum <strong>dolor sit</strong> amet, consectetur adipiscing elit.</p>
+  </body>
+</html>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+EM ELEMENT:The <em> element makes text italic. It also semantically places emphasis on the text, which again may affect things like screen readers. 
+To define an emphasized element, wrap the text content in an <em> tag.
+
+NESTING AND INDENTATION:
+You may have noticed that in all the examples in this lesson we indent any elements that are within other elements. This is known as nesting elements
+hen we nest elements within other elements, we create a parent and child relationship between them. The nested elements are the children and the element they are nested within is the parent.
+
+LISTS:
+UNORDERED LIST:
+If you want to have a list of items where the order doesn’t matter, like a shopping list of items that can be bought in any order, then you can use an unordered list.
+Unordered lists are created using the <ul> element, and each item within the list is created using the list item element <li>.
+<ul>
+  <li>Item 1</li>
+  <li>Item 2</li>
+  <li>Item 3</li>
+</ul>
+
+ORDERED LISTS:
+If you instead want to create a list of items where the order does matter, like step-by-step instructions for a recipe, or your top 10 favorite TV shows, then you can use an ordered list.
+Ordered lists are created using the <ol> element. Each individual item in them is again created using the list item element <li>. However, each list item in an ordered list begins with a number instead:
+<ol>
+  <li>Item 1</li>
+  <li>Item 2</li>
+  <li>Item 3</li>
+</ol>
+
+LINK:
+To create a link in HTML, we use the anchor element. An anchor element is defined by wrapping the text or another HTML element we want to be a link with an <a> tag.
+<a>About The Odin Project</a>You may have noticed that clicking this link doesn’t do anything. This is because an anchor tag on its own won’t know where we want to link to.
+we need to add an href (hypertext reference) attribute to the opening anchor tag. The value of the href attribute is the destination we want our link to go to.
+<a href="https://www.theodinproject.com/about" target="_blank" rel="noreferrer">About The Odin Project</a>
+noopener: Prevents the new tab from accessing the original page, which would have opened the possibility of phishing attacks like tabnabbing. Modern browsers all set this automatically for any links that have target="_blank", but you will often still see this manually set for historic browser compatibility.
+noreferrer: The same as noopener but also prevents certain details about the original page from being passed to the new page; referrer information is not always desirable to share.
+
+ABSOLUTE AND RELATIVE LINKS:
+Links to pages on other websites on the internet.
+Links to pages located on our own websites.
+
+ABSOLUTE LINK:
+Links to pages on other websites on the internet are called absolute links. A typical absolute link will be made up of the following parts: scheme://domain/path. An absolute link will always contain the scheme and domain of the destination.
+
+
 
