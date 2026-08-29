@@ -1,0 +1,22 @@
+Given a string s, return true if it is a palindrome, otherwise return false.
+A palindrome is a string that reads the same forward and backward. It is also case-insensitive and ignores all non-alphanumeric characters.
+Note: Alphanumeric characters consist of letters (A-Z, a-z) and numbers (0-9).
+Example 1:
+Input: s = "Was it a car or a cat I saw?"
+Output: true
+Explanation: After considering only alphanumerical characters we have "wasitacaroracatisaw", which is a palindrome.
+
+Example 2:
+Input: s = "tab a cat"
+Output: false
+
+Should know: Two pointers,basic array
+step 1:So bassically we are gonna use two pointers to iterate over the string from left and right 
+Step 2:And then we will again use while loop inside while loop to skip the spaces as mentioned in question from left and right
+step 3:To check for space create a userdefined function AlphaNum which returns true or false
+step 4:In the main while loop just check if left is not equals right then return false other wise left++ and right--
+step5:return true outside main while 
+  
+  
+
+  
